@@ -119,7 +119,7 @@ Deliberately making a false report to harm someone breaks this code. Reports mad
 
 ## 12. Changes
 
-We review this code at least once a year and after any serious incident. We will change the date at the top when we update it.
+We review this code from time to time and after any serious incident. We will change the date at the top when we update it.
 
 ## 13. Contact
 

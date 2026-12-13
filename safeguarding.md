@@ -36,7 +36,7 @@ We will:
 - Plan every activity with its safeguarding risks in mind (section 5).
 - Collect as little personal information about young people as we can, and keep it secure.
 - Share concerns with schools, children's services and the police when we need to.
-- Review this policy at least once a year and after any serious incident.
+- Review this policy regularly and after any serious incident.
 
 ## 4. Refract adults
 

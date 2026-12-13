@@ -54,7 +54,7 @@ Census does not run assessments of individual pupils in the 2026/27 academic yea
 
 Pupils start a survey by entering a code that belongs to their school or class. Codes identify the school or class, not the pupil.
 
-To stop misuse, we count requests to the survey for a short time. The address the request came from (IP address) is turned into a one-way code before it is stored and the count is deleted automatically within a day. We use Cloudflare Turnstile to check that a survey is being filled in by a person, not a program.
+To stop misuse, we count requests to the survey for a short time. The address the request came from (IP address) is turned into a one-way code before it is stored, and the count expires automatically after a short time. We use Cloudflare Turnstile to check that a survey is being filled in by a person, not a program.
 
 ### School staff who sign in
 
@@ -156,7 +156,7 @@ We use the following providers to run our services. They only process personal i
 | MongoDB Atlas | Census database, hosted on Amazon Web Services | Ireland (European Union) |
 | Clerk | Sign-in for school staff and Refract staff (Refract ID) | United States |
 | Cloudflare (Turnstile) | Checks that a survey is being completed by a person | Global network |
-| GitHub | Stores our code and encrypted Census backups, kept for 35 days | United States |
+| GitHub | Stores our code and encrypted Census backups | United States |
 | PagerDuty | Alerts Refract when something goes wrong; alerts contain technical details, not survey answers | United States |
 | Hack Club AI | Optional AI help in Census (for example, explaining a question in simpler words). It receives question wording and grouped figures only, never anyone's answers or names. | United States |
 | tawk.to | Chat on this website | United States |
@@ -169,16 +169,11 @@ Some providers are based in, or store information in, the United States or elsew
 
 ## 10. How long we keep it
 
-| Information | How long |
-|---|---|
-| Census individual survey responses | Kept for research, so that results can be compared from year to year. They have no names on them, so there is no fixed deletion date; we review once a year whether we still need them and delete any we do not. The law allows information kept only for research and statistics to be kept for longer, with safeguards such as these. |
-| Census grouped results and published reports | Kept, as they do not identify anyone |
-| Short-lived request counts (hashed IP addresses) | Deleted automatically within a day |
-| Encrypted backups | 35 days |
-| School staff accounts | Until the person leaves the school or the school stops using Census, then deleted within 12 months; security logs for up to 2 years |
-| School contact details | While we work with the school, and up to 2 years after |
-| Event registrations | Up to 12 months after the event; safeguarding records as long as the law requires |
-| Messages you send us | Up to 2 years |
+We keep information for as long as we need it for the purposes in this policy. For Census, that means keeping survey answers and grouped results so that they can be used for research and compared from one year to the next. When we no longer need information, we delete it or reduce it to grouped results that do not identify anyone.
+
+You can ask us to delete information about you at any time (see section 13). Some things are deleted automatically: request counts used to stop misuse expire after a short time, and old encrypted backups are replaced as new ones are made.
+
+Safeguarding records are kept for as long as the law and statutory guidance require.
 
 ## 11. Keeping it secure
 
