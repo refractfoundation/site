@@ -153,7 +153,7 @@ We use the following providers to run our services. They only process personal i
 | Provider | What it does | Where |
 |---|---|---|
 | Vercel | Hosts this website and Census | Global network, United States company |
-| MongoDB Atlas | Census database | Cloud data centre (region set by Refract) |
+| MongoDB Atlas | Census database, hosted on Amazon Web Services | Ireland (European Union) |
 | Clerk | Sign-in for school staff and Refract staff (Refract ID) | United States |
 | Cloudflare (Turnstile) | Checks that a survey is being completed by a person | Global network |
 | GitHub | Stores our code and encrypted Census backups, kept for 35 days | United States |
@@ -171,7 +171,7 @@ Some providers are based in, or store information in, the United States or elsew
 
 | Information | How long |
 |---|---|
-| Census individual survey responses | Up to three academic years after the year they were collected (so that a school can compare one year with the next), then deleted |
+| Census individual survey responses | Kept for research, so that results can be compared from year to year. They have no names on them, so there is no fixed deletion date; we review once a year whether we still need them and delete any we do not. The law allows information kept only for research and statistics to be kept for longer, with safeguards such as these. |
 | Census grouped results and published reports | Kept, as they do not identify anyone |
 | Short-lived request counts (hashed IP addresses) | Deleted automatically within a day |
 | Encrypted backups | 35 days |
