@@ -1,129 +1,118 @@
 ---
-title: Terms and Conditions
+title: Terms of Use
 layout: page
 permalink: /terms
-description: "The terms and conditions for using The Refract Foundation’s website, events and programmes."
+description: "The terms for using The Refract Foundation’s website, the Refract Census platform, and our events and programmes."
 ---
 
-# Terms and Conditions
+# Terms of Use
 
-**Last Updated:** 31 May 2026
+**Last updated:** 13 December 2026
 
-## 1. Introduction
+These terms apply when you use this website, Refract Census (our survey platform for schools, including Refract ID sign-in), or take part in our events and programmes. By using them you agree to these terms. If you do not agree, please do not use them.
 
-These Terms and Conditions govern the use of the Refract Foundation website, services, programmes, events and research activities.
+How we handle personal information is explained in our [Privacy Policy](/privacy). Behaviour at our events and in our programmes is covered by our [Code of Conduct](/conduct) and [Safeguarding Policy](/safeguarding).
 
-By accessing or using our services, you agree to be bound by these Terms.
+## 1. Who we are
 
-If you do not agree to these Terms, you should not use our services.
+The Refract Foundation ("Refract", "we", "us") is a youth-led non-profit working on digital literacy, digital inclusion and online safety for young people in the West Midlands. Refract is fiscally sponsored by Hack Club, a United States 501(c)(3) nonprofit (EIN 81-2908499).
 
-## 2. Who We Are
+Contact: [hello@refractfoundation.org](mailto:hello@refractfoundation.org).
 
-The Refract Foundation ("Refract", "we", "our", "us") is a youth-led initiative focused on improving digital literacy, digital inclusion, online safety and access to digital skills for young people.
+## 2. Using our services
 
-Refract Foundation operates under the fiscal sponsorship of Hack Club, a United States 501(c)(3) nonprofit organisation (EIN 81-2908499).
+You must not:
 
-## 3. Use of Services
+- Break the law, or help anyone else to, using our services.
+- Try to get into accounts, data or parts of our systems you have not been given access to, or test their security without our written permission.
+- Disrupt our services, including by sending automated or bulk requests, or getting round rate limits or bot checks.
+- Submit survey responses that you know are false, or submit responses on someone else's behalf.
+- Share access codes, class codes, share links or passwords with anyone who should not have them.
+- Try to identify any person from Census results, or combine Census results with other information to do so.
+- Upload or write anything unlawful, abusive or that identifies another person.
 
-You agree to use our services only for lawful purposes and in a manner that does not:
+If you find a security problem, please tell us at [hello@refractfoundation.org](mailto:hello@refractfoundation.org) and do not use it further. We will not take action against anyone who reports a problem to us in good faith and stops there.
 
-- Violate applicable laws or regulations.
-- Infringe the rights of others.
-- Interfere with the operation or security of our systems.
-- Attempt to gain unauthorised access to systems or data.
-- Misuse surveys, forms, applications or research platforms.
-- Submit false, misleading or fraudulent information.
+We may suspend or remove access to any of our services where we reasonably believe these terms have been broken.
 
-We reserve the right to restrict or terminate access where misuse is identified.
+## 3. Census for schools
 
-## 4. Educational Institutions
+These terms apply to every school, academy trust and local authority that takes part in Census, and to the staff who use it. Where we have a separate written agreement with a school, trust or local authority, that agreement takes priority where the two differ.
 
-Where services are used by schools, academy trusts, local authorities or other educational institutions:
+### What the school does
 
-- The institution is responsible for ensuring any required consent or lawful basis exists.
-- The institution is responsible for communicating participation requirements where appropriate.
-- Refract Foundation may rely upon information provided by institutions as accurate and complete.
-- Institutions must not attempt to identify individuals from anonymised or aggregated datasets.
+A school that takes part agrees to:
 
-## 5. Intellectual Property
+- Send parents and carers the Census letter (or its own version, which must keep the information about who sees results and about partners) before its pupils take part, and give them a reasonable time to say they would rather their child did not take part.
+- Make sure pupils whose parents or carers have said no do not take part, and that no pupil is made to take part.
+- Supervise pupils while they complete the survey and follow its own safeguarding procedures if a pupil becomes upset or discloses a concern.
+- Keep its access codes and class codes within the school and tell us if a code may have been shared more widely.
+- Give Census accounts only to staff who need them, and remove access when someone leaves or changes role. (Staff access is set in Refract ID.)
+- Use results only to support its pupils and staff and plan its work, and not try to identify any individual from them.
 
-Unless otherwise stated, content, branding, reports, materials, research outputs and systems produced by Refract Foundation remain the property of Refract Foundation or its licensors.
+### What Refract does
 
-Nothing in these Terms grants ownership rights to users.
+Refract agrees to:
 
-## 6. Privacy
+- Run the survey and keep the answers secure, as described in our [Privacy Policy](/privacy).
+- Keep surveys anonymous and hide any group of fewer than 10 people in results seen outside Refract.
+- Only give partners the limited, grouped results described in the [Privacy Policy](/privacy#partners).
+- List the school by name on the Census home page only while it has a survey open, so its pupils and staff can find it.
+- Share a report about the school with it before we publish that report.
+- Tell the school before making a change that affects how its pupils' or staff's answers are used.
 
-Use of our services is also governed by our Privacy Policy.
+### Survey windows
 
-By using our services, you acknowledge that information may be processed as described in the Privacy Policy.
+Each school's survey is open for the dates agreed with that school. We may close a survey early if we believe it is being misused.
 
-## 7. Third-Party Services
+### Cost
 
-Our services may rely on third-party providers including:
+Census is free for schools unless we have agreed otherwise in writing.
 
-- Website hosting providers
-- Survey and form platforms
-- Data storage providers
-- Communication platforms
-- Analytics providers
+### Leaving
 
-We are not responsible for the availability, security or privacy practices of third-party services.
+A school can stop taking part at any time by telling us. Answers already given stay in Census and are kept and deleted as the Privacy Policy describes; they are anonymous, so they cannot be picked out by pupil.
 
-## 8. Availability
+## 4. Accounts
 
-We do not guarantee uninterrupted, secure or error-free operation of services.
+Staff accounts are personal. Do not share your sign-in or let anyone else use your account. You are responsible for what is done with it. Tell us straight away if you think someone else has used it.
 
-We may modify, suspend or discontinue services at any time without notice.
+## 5. Results, reports and our materials
 
-## 9. Limitation of Liability
+Census surveys, the platform, our reports, logos and other materials belong to Refract or the people who license them to us.
 
-To the fullest extent permitted by law:
+A school may use and share its own Census results and reports within its community, with its trust or local authority, with governors and with inspectors, as long as it does not remove the information about how the results were produced or try to identify anyone.
 
-- Refract Foundation is not liable for indirect, incidental or consequential losses arising from use of our services.
-- We do not guarantee the accuracy, completeness or reliability of research outputs, reports or datasets.
-- > Services are provided on an "as available" and "as is" basis.
->
-> Nothing in these Terms excludes liability where exclusion would be unlawful.
+Published Census reports and our learning resources may be shared for non-commercial purposes with credit to The Refract Foundation, unless they say otherwise.
 
-## 10. Indemnity
+## 6. Accuracy of results
 
-You agree to indemnify and hold harmless Refract Foundation, its volunteers, contributors, partners and fiscal sponsor from claims, damages, liabilities or expenses arising from:
+Census results describe what pupils and staff told us. They depend on how many people took part and how honestly they answered, and they are not an inspection judgement or a formal assessment of any pupil. Use them as one source of evidence among others.
 
-- Misuse of services.
-- Breach of these Terms.
-- Unlawful conduct connected to your use of our services.
+## 7. Availability and changes
 
-## 11. International Operations
+We work to keep our services running but cannot promise they will always be available or free of errors. We may change or stop a service. If we plan to stop Census while a school's survey is open, we will tell the school in advance where we can.
 
-Refract Foundation operates primarily within the United Kingdom but may use international service providers.
+## 8. Our responsibility to you
 
-Use of services may involve the processing of information in other jurisdictions in accordance with applicable safeguards and the Privacy Policy.
+Nothing in these terms limits our liability for death or personal injury caused by our negligence, for fraud, or for anything else the law does not allow us to limit.
 
-## 12. Changes
+Otherwise, our services are provided free of charge for educational and charitable purposes, and we are not responsible for losses that were not foreseeable, or for business losses such as lost profit or opportunity.
 
-We may update these Terms from time to time.
+## 9. Other websites
 
-Updated versions will be published on our website.
+Our website links to other websites and our services use providers listed in the Privacy Policy. We are not responsible for the content of other websites.
 
-Continued use of services constitutes acceptance of the current version.
+## 10. Changes to these terms
 
-## 13. Governing Law
+We may update these terms. We will change the date at the top, and tell schools taking part in Census about changes that affect them before they take effect.
 
-These Terms are governed by the laws of England and Wales.
+## 11. Law
 
-Any disputes arising from these Terms shall be subject to the jurisdiction of the courts of England and Wales.
+These terms are governed by the law of England and Wales, and the courts of England and Wales can decide any dispute. If you live in Scotland or Northern Ireland, you can also bring proceedings in your local courts.
 
-## 14. Contact
+## 12. Contact
 
-**General enquiries**
-
-[hello@refractfoundation.org](mailto:hello@refractfoundation.org)
-
-**Privacy enquiries**
-
-[dpo@refractfoundation.org](mailto:dpo@refractfoundation.org)
-
-**Website**
-
-[refractfoundation.org](https://refractfoundation.org)
-
+- **General enquiries:** [hello@refractfoundation.org](mailto:hello@refractfoundation.org)
+- **Privacy:** [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org)
+- **Safeguarding:** [safeguarding@refractfoundation.org](mailto:safeguarding@refractfoundation.org)

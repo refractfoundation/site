@@ -2,240 +2,222 @@
 title: Privacy Policy
 layout: page
 permalink: /privacy
-description: "How The Refract Foundation collects, uses and protects personal data, including Census responses and event registrations."
+description: "How The Refract Foundation collects, uses, shares and protects personal data, including Census survey answers, school accounts, events and this website."
 ---
 
 # Privacy Policy
 
-**Last Updated:** 25 July 2026
+**Last updated:** 13 December 2026
 
-## 1. Introduction
+This policy explains what personal information The Refract Foundation ("Refract", "we", "us") collects, why, who can see it, how long we keep it and what you can do about it. It covers this website, Refract Census (our survey platform for schools), our events and programmes, and anyone who contacts us.
 
-The Refract Foundation ("Refract", "we", "our", or "us") is committed to protecting your privacy and handling personal information responsibly.
+We have written it in plain English. If anything is unclear, email [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org).
 
-This Privacy Policy explains what information we collect, how we use it, who we share it with, and the rights you have under applicable data protection laws, including the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
+## 1. Who we are
 
-By using our website, participating in our programmes or research, attending our events, or otherwise interacting with Refract, you agree to the practices described in this policy.
+The Refract Foundation is a youth-led non-profit working on digital literacy, digital inclusion and online safety for young people in the West Midlands.
 
-## 2. Who We Are
+Refract is fiscally sponsored by Hack Club, a United States 501(c)(3) nonprofit (EIN 81-2908499). Hack Club holds our funds and provides financial and charitable oversight. It does not run our programmes or have access to Census survey answers.
 
-The Refract Foundation is a youth-led non-profit organisation working to improve digital literacy, digital inclusion, online safety and access to technology education.
+For the information described in this policy, Refract decides how and why it is used, so we are responsible for it. Where we run Census with a school, the school also makes decisions about taking part, telling parents and carers, and who in the school sees results (see section 4).
 
-We deliver educational programmes, conduct research, organise events, and create resources that help young people develop digital skills.
+Privacy contact: [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org). We do not currently have a formally appointed Data Protection Officer; this address reaches the person at Refract responsible for data protection.
 
-Refract Foundation operates under the fiscal sponsorship of Hack Club, a United States 501(c)(3) nonprofit organisation (EIN 81-2908499). Hack Club provides financial administration and charitable oversight but does not generally determine how Refract delivers its programmes or processes personal information.
+## 2. Summary
 
-We may also work with schools, colleges, charities, public bodies and other partner organisations. Where those organisations collect information independently, their own privacy policies will apply.
+- **Census surveys are anonymous.** We do not ask pupils or staff for their name, email address, date of birth, pupil number or home address.
+- **Schools see grouped results.** Any group of fewer than 10 people is hidden.
+- **Partners may see limited, grouped results** for the schools or areas relevant to their work. They never see names, anyone's individual answers or written answers (see section 6).
+- **We never sell personal information** and we do not use it for advertising.
+- **Taking part in Census is voluntary.** Parents and carers can tell the school if they would rather their child did not take part, and pupils can stop at any time.
 
-For privacy enquiries, contact [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org).
+## 3. What we collect
 
-## 3. When This Policy Applies
+### Census survey answers (pupils and staff)
 
-This policy applies whenever you:
+Census asks pupils and school staff about their access to technology, their digital skills and confidence, online safety and how they learn about technology. Surveys are run in school, usually on school devices.
 
-- Visit our websites
-- Participate in our programmes or research
-- Complete forms or surveys
-- Register for events
-- Contact us
-- Apply to volunteer or work with us
-- Use any other services operated by Refract Foundation
+A survey response contains:
 
-## 4. Information We Collect
+- The answers given, including any written answers.
+- Background questions, which vary by survey. These can include year group, gender, ethnicity, whether the pupil receives free school meals or pupil premium, whether there is a device or internet access at home and, for staff, role and length of service. Every sensitive question has a "prefer not to say" answer.
+- The school, the survey round and the date and time the survey was sent.
+- Technical details we need to run the survey: a random session identifier, how long each section took, and a record that the privacy notice was agreed to (the date and a fingerprint of the notice shown). For primary pupils we also record that the pupil said they were happy to take part.
 
-### Information You Provide
+Census does **not** collect names, email addresses, dates of birth, pupil numbers (UPNs) or home addresses from people completing surveys. We ask people not to write anything that could identify themselves or anyone else in written answers. If a written answer does contain identifying information, we remove it when we find it.
 
-Depending on how you interact with us, we may collect:
+Because responses have no names on them, we cannot pick out one person's answers later (see section 9).
 
-- Name
-- Email address
-- School, college or organisation
-- Event registration details
-- Application information
-- Messages you send us
-- Feedback and survey responses
+Census does not run assessments of individual pupils in the 2026/27 academic year. If we start doing so, we will update this policy and the information schools give parents and carers first.
 
-### Information Collected Automatically
+### Class and access codes
 
-When you use our website, we may collect:
+Pupils start a survey by entering a code that belongs to their school or class. Codes identify the school or class, not the pupil.
 
-- IP address
-- Browser and device information
-- Operating system
-- Pages visited
-- Website usage statistics
-- Security and diagnostic logs
+To stop misuse, we count requests to the survey for a short time. The address the request came from (IP address) is turned into a one-way code before it is stored, and the count expires automatically after a short time. We use Cloudflare Turnstile to check that a survey is being filled in by a person, not a program.
 
-### Programme and Research Information
+### School staff who sign in
 
-Some programmes may collect information about:
+Teachers and leaders who run classes or view results sign in through Refract ID (id.refractfoundation.org). For them we hold their name, school email address, school or organisation and role, and a record of what they do in Census (for example, starting a class session or downloading results), kept for security.
 
-- Digital skills
-- Technology access
-- Confidence using technology
-- Online safety awareness
-- Learning experiences
-- Attitudes towards digital technology
+Staff who sign in see counts of how many pupils have taken part, never pupils' individual answers.
 
-Where appropriate, we may also collect optional demographic information such as:
+### Schools, trusts and local authorities
 
-- Year group
-- Gender
-- Ethnicity
-- Additional learning needs
-- Indicators of economic disadvantage
+We hold details about each school that takes part: its name, phase and key stages, its trust or local authority, published school data (such as pupil numbers and the proportion eligible for free school meals, shown in bands), and the name and work email address of the school's contact for Census.
 
-Unless clearly stated otherwise, our programmes are designed **not** to collect names, email addresses, student identifiers, home addresses or other directly identifying information.
+When we are talking to a school about taking part, we keep the work contact details its staff have given us or that are published by the school.
 
-Please do not include personal information in free-text responses unless specifically requested.
+### Events, programmes, volunteering and contact
 
-## 5. How We Use Information
+If you register for an event, apply to volunteer or work with us, or contact us, we collect what you give us: usually your name, email address, school or organisation, age group, any access or dietary needs you tell us about, and your messages. For under-18s at events, we also collect a parent or carer's contact details.
 
-We use information to:
+### This website
 
-- Deliver our programmes and services
-- Conduct educational research
-- Improve our resources and initiatives
-- Measure impact
-- Produce reports and recommendations
-- Organise events
-- Communicate with participants and partners
-- Support funding and grant applications
-- Protect our systems and services
-- Meet legal and safeguarding obligations
+Our website is hosted by Vercel, which keeps short-lived server logs (including IP addresses) for security and to keep the site running. We do not use advertising or tracking cookies.
 
-Where possible, research findings are reported using anonymised or aggregated data.
+The chat window on this website is provided by tawk.to. If you use it, tawk.to processes your messages and anything you choose to give us, such as your name and email address, and sets cookies so that the chat works.
 
-## 6. Our Legal Basis
+## 4. How we use it and our lawful basis
 
-Where UK GDPR applies, we process personal information under one or more of the following lawful bases:
+Under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018 we must have a lawful basis for using personal information.
 
-- **Consent** – where you choose to provide information or participate.
-- **Legitimate Interests** – to deliver our charitable activities, conduct research, improve services and administer the organisation.
-- **Legal Obligation** – where we must comply with applicable laws.
-- **Public Task or Public Interest** – where research or educational activities contribute to the public benefit.
+| What we do | Why | Lawful basis |
+|---|---|---|
+| Run Census surveys and produce grouped results for schools, trusts, local authorities and partners | To understand digital skills, access and online safety so that schools and others can plan support | Legitimate interests. We have weighed this against the interests of pupils and staff: surveys are anonymous, voluntary, results are grouped and small groups are hidden. |
+| List schools taking part, and publish reports | So pupils and staff can find their school's survey, and to share what Census finds | Legitimate interests. The list names schools, not people. Published reports only contain grouped results. |
+| Accounts for school staff | To let them run classes and see their school's results | Legitimate interests (and the agreement with their school) |
+| Events, programmes and volunteering | To organise and run them safely | Legitimate interests, or contract where you have an agreement with us; consent for photos (see section 7) |
+| Safeguarding | To protect children and young people | Legal obligation and vital interests where they apply; otherwise legitimate interests |
+| Replying when you contact us | To answer you | Legitimate interests |
+| Security and preventing misuse | To keep our services safe | Legitimate interests |
 
-## 7. Sharing Information
+We ask people to agree to the privacy notice before starting a Census survey. That is to make sure they know what happens to their answers and that it is their choice to take part. We do not rely on that agreement as the lawful basis, because pupils and staff may feel they cannot say no in a school setting.
 
-We may share information where necessary with:
+Some surveys ask about ethnicity, which the law treats as special category information (as it does health, disability, religion and sexual orientation). We only ask such questions with a "prefer not to say" answer, only report the answers for groups of 10 or more, and rely on the condition for archiving, research and statistics in the Data Protection Act 2018 (Schedule 1, paragraph 4), with the safeguards it requires.
 
-- Schools and colleges
-- Academy trusts
-- Local authorities
-- Research partners
-- Charities and non-profit organisations
-- Technology providers
-- Professional advisers
-- Funders
+### The school's role
 
-Where practical, information is shared in anonymised, aggregated or pseudonymised form.
+Each school that takes part decides to run Census, tells its parents and carers using our letter, handles requests from parents or carers who would rather their child did not take part, and controls which of its staff can see its results. Refract decides what the surveys ask, how answers are stored and how results are reported.
 
-We may publish reports, dashboards and research findings that are designed to prevent individuals from being identified.
+## 5. Who can see Census results
 
-We may also disclose information where required by law, safeguarding obligations, or to protect the rights, safety or security of Refract Foundation or others.
+| Who | What they can see |
+|---|---|
+| Refract staff and approved volunteers | Individual survey responses, without names, for checking quality and producing reports. Access is limited to named people with their own sign-in. |
+| The school | Grouped results for its own pupils and staff, and written answers without names. Any group of fewer than 10 people is hidden. |
+| The school's trust or local authority | The same grouped results for the schools in its group, with groups of fewer than 10 hidden. |
+| Partner organisations | Limited, grouped results only (see section 6) |
+| The public | The names of schools with a survey open, listed on the Census home page so participants can find their school, and published reports, which contain grouped results only. |
 
-> **We never sell personal information.**
+Nobody outside Refract is given individual survey responses.
 
-## 8. Third-Party Services
+## 6. Partner organisations {#partners}
 
-We use trusted third-party providers to help deliver our services.
+Refract works with partner organisations so that what Census finds turns into support for young people. **Any of our partners may be given limited access to Census data.** We do not ask each school to approve each partner separately; this notice covers all of them, and the current list is below.
 
-These may include:
+**What partners can see.** Grouped, de-identified results for the schools, trusts or areas relevant to their work, through their own Census sign-in or a summary we send them.
 
-- Tally
-- Airtable
-- GitHub
-- Vercel
-- Purelymail
-- tawk.to
-- Website analytics providers
-- Cloud storage and productivity platforms
+**What partners can never see.** Names, anyone's individual answers, written answers, any group of fewer than 10 people, or results that compare one named school against another.
 
-These providers may process information on our behalf and are required to maintain appropriate security and privacy safeguards.
+**Who our partners are.** Partners fall into these categories:
 
-## 9. International Transfers
+- **Education and online-safety organisations** that deliver lessons, workshops or programmes in schools, so they can plan and improve that work.
+- **Research partners**, such as universities and research charities, studying digital skills and inclusion.
+- **Public bodies**, such as local authorities and combined authorities, planning digital-skills and inclusion support for an area.
+- **Funders**, who receive published or grouped results to show what their funding has achieved.
 
-Some of the services we use operate internationally and may process information outside the United Kingdom.
+Every partner agrees in writing to use results only for the purpose we share them for, not to try to identify anyone, not to pass them on, and to delete them when asked.
 
-Where personal information is transferred internationally, we take reasonable steps to ensure appropriate safeguards are in place, such as recognised adequacy decisions, standard contractual clauses, or equivalent legal protections.
+**Current partners**
 
-## 10. Data Retention
+{% assign data_partners = site.data.census.data_partners -%}
+{%- if data_partners and data_partners.size > 0 -%}
+{%- for partner in data_partners %}
+- **{% if partner.href %}[{{ partner.name }}]({{ partner.href }}){% else %}{{ partner.name }}{% endif %}**{% if partner.purpose %}: {{ partner.purpose }}{% endif %}
+{%- endfor %}
+{%- else -%}
+No partner currently has access to Census results.
+{%- endif %}
 
-We keep personal information only for as long as necessary for the purposes described in this policy or to comply with legal obligations.
+We update this list before a new partner is given access.
 
-When information is no longer required, it is securely deleted, anonymised or otherwise disposed of.
+## 7. Photos and filming at events
 
-Anonymous statistical and research data may be retained indefinitely.
+We sometimes take photos or film at events. We ask for consent first, from a parent or carer for anyone under 18, and will not name a young person in a photo without that consent. You can ask us to remove a photo of you or your child from our website or social media at any time.
 
-## 11. Data Security
+## 8. Service providers
 
-We use appropriate technical and organisational measures to protect personal information, including:
+We use the following providers to run our services. They only process personal information on our instructions and are bound by contracts that require them to keep it secure.
 
-- Access controls
-- Authentication
-- Secure cloud infrastructure
-- Encryption where appropriate
-- Security monitoring
-- Regular software updates
+| Provider | What it does | Where |
+|---|---|---|
+| Vercel | Hosts this website and Census | Global network, United States company |
+| MongoDB Atlas | Census database, hosted on Amazon Web Services | Ireland (European Union) |
+| Clerk | Sign-in for school staff and Refract staff (Refract ID) | United States |
+| Cloudflare (Turnstile) | Checks that a survey is being completed by a person | Global network |
+| GitHub | Stores our code and encrypted Census backups | United States |
+| PagerDuty | Alerts Refract when something goes wrong; alerts contain technical details, not survey answers | United States |
+| Hack Club AI | Optional AI help in Census (for example, explaining a question in simpler words). It receives question wording and grouped figures only, never anyone's answers or names. | United States |
+| tawk.to | Chat on this website | United States |
+| Purelymail | Our email | United States |
+| Tally and Airtable | Event registration and volunteer forms | United States / European Union |
 
-Although we work to keep information secure, no system can guarantee absolute security.
+## 9. International transfers
 
-## 12. Cookies
+Some providers are based in, or store information in, the United States or elsewhere outside the UK. Where they do, we rely on the UK's adequacy regulations (including the UK–US data bridge, where the provider is certified), or the International Data Transfer Agreement or Addendum to the EU standard contractual clauses.
 
-Our website may use cookies and similar technologies to:
+## 10. How long we keep it
 
-- Remember your preferences
-- Improve website performance
-- Understand how visitors use our website
-- Maintain security
+We keep information for as long as we need it for the purposes in this policy. For Census, that means keeping survey answers and grouped results so that they can be used for research and compared from one year to the next. When we no longer need information, we delete it or reduce it to grouped results that do not identify anyone.
 
-Where required by law, we will request your consent before using non-essential cookies.
+You can ask us to delete information about you at any time (see section 13). Some things are deleted automatically: request counts used to stop misuse expire after a short time, and old encrypted backups are replaced as new ones are made.
 
-## 13. Children's Privacy
+Safeguarding records are kept for as long as the law and statutory guidance require.
 
-Many of our programmes are designed for young people.
+## 11. Keeping it secure
 
-We are committed to handling children's information responsibly and in accordance with applicable data protection and safeguarding requirements.
+Census data is encrypted in transit and at rest. Only named Refract staff and approved volunteers can see individual responses, each with their own sign-in. Every change made in Census by a signed-in person is recorded. Backups are encrypted with a key held separately.
 
-Where activities are delivered through schools or other educational organisations, participation and data collection may be managed in partnership with those organisations.
+No system is perfectly secure. If something goes wrong that puts people at risk, we will tell the schools affected and, where the law requires, the Information Commissioner's Office (ICO) within 72 hours, and the people affected.
 
-## 14. Your Rights
+## 12. Children and young people
 
-Subject to applicable law, you may have the right to:
+Most people who take part in Census are children. We design it for them:
 
-- Access your personal information
-- Correct inaccurate information
-- Request deletion of your information
-- Restrict processing
-- Object to certain processing
-- Request a copy of your data
-- Withdraw consent where consent is relied upon
+- It does not ask for names or anything else that directly identifies a pupil.
+- The privacy notice is written for pupils, and primary pupils are asked whether they are happy to take part before they start.
+- Any pupil can skip questions or stop at any time, with no consequence.
+- Results are only reported for groups of 10 or more.
+- Nothing we collect is used for advertising or to profile individual pupils.
 
-To exercise your rights, email [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org).
+If you are a young person and have a question about your information, you can ask a teacher, your parent or carer, or email us yourself at [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org).
+
+## 13. Your rights
+
+You have the right to ask us for a copy of your information, to correct it, to delete it, to restrict or object to how we use it, to have it moved to another organisation, and to withdraw consent where we rely on consent.
+
+Because Census responses have no names on them, we usually cannot find one person's answers, so we cannot give you a copy of them or delete them on their own. If you would rather a child did not take part, tell the school **before** the survey. You can still contact us and we will do what we can.
+
+To use your rights, email [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org). We will reply within one month. We may ask you to confirm who you are.
+
+## 14. Cookies and similar technologies
+
+- **Census** uses cookies only for staff sign-in (set by Clerk). For pupils, the survey keeps answers on the device for up to 30 minutes so that work is not lost if the page is refreshed; the pupil is always asked whether to carry on, because devices are shared. Cloudflare Turnstile may also store information on the device to tell people from programs.
+- **This website** sets no cookies of its own. tawk.to sets cookies so the chat window works.
+
+These are needed for the services to work, so we do not ask for consent to them.
 
 ## 15. Complaints
 
-If you have concerns about how we handle personal information, please contact us first so we can try to resolve the issue.
+Please tell us first at [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org) so we can try to put things right. You can also complain to the Information Commissioner's Office at [ico.org.uk/make-a-complaint](https://ico.org.uk/make-a-complaint) or on 0303 123 1113.
 
-You also have the right to complain to the Information Commissioner's Office (ICO).
+## 16. Changes to this policy
 
-## 16. Changes to This Policy
-
-We may update this Privacy Policy from time to time.
-
-The latest version will always be published on our website with the revised "Last Updated" date.
+We will update this page when how we use information changes, and change the date at the top. Before a change that affects Census, we tell the schools taking part so they can let parents and carers know.
 
 ## 17. Contact
 
-**Privacy enquiries**
-
-[dpo@refractfoundation.org](mailto:dpo@refractfoundation.org)
-
-**General enquiries**
-
-[hello@refractfoundation.org](mailto:hello@refractfoundation.org)
-
-**Website**
-
-[refractfoundation.org](https://refractfoundation.org)
-
+- **Privacy:** [dpo@refractfoundation.org](mailto:dpo@refractfoundation.org)
+- **General enquiries:** [hello@refractfoundation.org](mailto:hello@refractfoundation.org)
+- **Safeguarding:** [safeguarding@refractfoundation.org](mailto:safeguarding@refractfoundation.org)

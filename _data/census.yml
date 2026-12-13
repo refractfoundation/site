@@ -117,3 +117,8 @@ receives:
     text: Accessible overviews for staff, governors and leadership teams.
   - name: A data dashboard
     text: Raw and filtered data for deeper exploration.
+
+# Partners given limited access to grouped Census results, listed on /privacy#partners.
+# Add a partner here BEFORE it is given access. Keep the purpose to one sentence.
+#   - { name: Example CIC, href: https://example.org, purpose: "Plans its online-safety workshops for the schools it works with." }
+data_partners: []
