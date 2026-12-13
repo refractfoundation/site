@@ -85,7 +85,7 @@ Under the UK General Data Protection Regulation (UK GDPR) and the Data Protectio
 | What we do | Why | Lawful basis |
 |---|---|---|
 | Run Census surveys and produce grouped results for schools, trusts, local authorities and partners | To understand digital skills, access and online safety so that schools and others can plan support | Legitimate interests. We have weighed this against the interests of pupils and staff: surveys are anonymous, voluntary, results are grouped and small groups are hidden. |
-| Publish reports | To share what Census finds | Legitimate interests. Published reports only contain grouped results and name a school only with its agreement. |
+| List schools taking part, and publish reports | So pupils and staff can find their school's survey, and to share what Census finds | Legitimate interests. The list names schools, not people. Published reports only contain grouped results. |
 | Accounts for school staff | To let them run classes and see their school's results | Legitimate interests (and the agreement with their school) |
 | Events, programmes and volunteering | To organise and run them safely | Legitimate interests, or contract where you have an agreement with us; consent for photos (see section 7) |
 | Safeguarding | To protect children and young people | Legal obligation and vital interests where they apply; otherwise legitimate interests |
@@ -108,7 +108,7 @@ Each school that takes part decides to run Census, tells its parents and carers 
 | The school | Grouped results for its own pupils and staff, and written answers without names. Any group of fewer than 10 people is hidden. |
 | The school's trust or local authority | The same grouped results for the schools in its group, with groups of fewer than 10 hidden. |
 | Partner organisations | Limited, grouped results only (see section 6) |
-| The public | Published reports, which contain grouped results only. A school is only named publicly with its agreement. |
+| The public | The names of schools with a survey open, listed on the Census home page so participants can find their school, and published reports, which contain grouped results only. |
 
 Nobody outside Refract is given individual survey responses.
 

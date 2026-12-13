@@ -49,7 +49,6 @@ A school that takes part agrees to:
 - Keep its access codes and class codes within the school and tell us if a code may have been shared more widely.
 - Give Census accounts only to staff who need them, and remove access when someone leaves or changes role. (Staff access is set in Refract ID.)
 - Use results only to support its pupils and staff and plan its work, and not try to identify any individual from them.
-- Tell us whether it agrees to be named in published reports and on our website.
 
 ### What Refract does
 
@@ -58,7 +57,8 @@ Refract agrees to:
 - Run the survey and keep the answers secure, as described in our [Privacy Policy](/privacy).
 - Keep surveys anonymous and hide any group of fewer than 10 people in results seen outside Refract.
 - Only give partners the limited, grouped results described in the [Privacy Policy](/privacy#partners).
-- Name a school publicly only with its agreement.
+- List the school by name on the Census home page only while it has a survey open, so its pupils and staff can find it.
+- Share a report about the school with it before we publish that report.
 - Tell the school before making a change that affects how its pupils' or staff's answers are used.
 
 ### Survey windows
