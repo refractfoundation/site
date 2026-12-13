@@ -129,6 +129,8 @@
   h1,
   h2 {
     margin-top: 2.5rem;
+    // Linked sections (/privacy#partners) land below the sticky header.
+    scroll-margin-top: 7rem;
 
     &::after {
       content: "";
@@ -165,6 +167,29 @@
     border-left: 3px solid var(--accent);
     color: var(--forest);
     font-size: 1.2em;
+  }
+
+  // Policy tables (who sees what, retention). Scroll sideways on narrow screens
+  // rather than squeezing the columns.
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.95em;
+  }
+
+  th,
+  td {
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    color: var(--forest);
+    border-bottom: 2px solid var(--brown);
   }
 
   hr {
