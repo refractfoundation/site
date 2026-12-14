@@ -58,7 +58,7 @@ layout: default
       <img class="census-band__logo" src="{{ census.logo }}" alt="{{ census.title }}" width="{{ census.logo_w }}" height="{{ census.logo_h }}">
       <h2 id="census-heading" class="rule">{{ home.census.heading }}</h2>
       <p class="census-band__lede">{{ home.census.text }}</p>
-      <ul class="chip-list" aria-label="The four Digital Literacy indices">
+      <ul class="chip-list" aria-label="The four Digital Inclusion indices">
         {%- for index in site.data.census.indices %}
         <li><b>{{ index.code }}</b>{{ index.short }}</li>
         {%- endfor %}
