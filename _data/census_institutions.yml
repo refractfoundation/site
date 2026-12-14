@@ -16,7 +16,7 @@
 #     pdf:       path from site root; URL-encode any spaces as %20
 #     students:  number surveyed (optional)
 #     years:     year groups surveyed (optional)
-#     dls:       Digital Literacy Score (optional)
+#     dls:       Digital Inclusion Score (optional)
 - slug: osca
   name: Ormiston Sandwell Community Academy
   type: Secondary school

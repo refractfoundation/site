@@ -22,7 +22,7 @@ findings:
   - { value: 96%, text: "have a smartphone outside school." }
   - { value: 76%, text: "of students learn digital skills at school." }
 
-# The four Digital Literacy indices that make up the Digital Literacy Score (DLS).
+# The four Digital Inclusion indices that make up the Digital Inclusion Score (DIS).
 indices:
   - { code: DAI, name: Digital Access, short: Access, text: "Access to devices, connectivity and the internet." }
   - { code: DCI, name: Digital Confidence, short: Confidence, text: "Comfort and self-efficacy using digital tools." }
