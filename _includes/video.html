@@ -1,0 +1,12 @@
+{%- comment -%}
+  A self-hosted video with the browser's own controls. Nothing downloads until play is pressed.
+
+  Parameters
+    src     path to an H.264 MP4
+    poster  path to the still shown before playing
+    label   describes the video to screen readers
+{%- endcomment -%}
+<video class="video" controls playsinline preload="none" width="1920" height="1080" poster="{{ include.poster }}" aria-label="{{ include.label | escape }}">
+  <source src="{{ include.src }}" type="video/mp4">
+  <a href="{{ include.src }}">Download the video</a>
+</video>

@@ -1,0 +1,14 @@
+// Self-hosted videos (_includes/video.html).
+
+.video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  background: var(--forest);
+}
+
+.post .video {
+  margin-block: 2rem;
+}

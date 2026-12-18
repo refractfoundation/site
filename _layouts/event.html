@@ -3,7 +3,7 @@ layout: default
 ---
 {%- comment -%}
   One layout for every event. Whether it reads as a recap or an upcoming event is decided
-  from the date. Spotlight, projects, gallery and partners are shown only when the event has them.
+  from the date. Video, spotlight, projects, gallery and partners are shown only when the event has them.
 {%- endcomment -%}
 {%- assign is_past = false -%}
 {%- if page.date <= site.time -%}{%- assign is_past = true -%}{%- endif -%}
@@ -38,6 +38,12 @@ layout: default
       <h2 class="rule">{% if is_past %}The day{% else %}The plan{% endif %}</h2>
       <div class="event-story__text">{{ content }}</div>
     </div>
+    {%- if page.video %}
+    <div class="event-video">
+      <h2 class="rule">Watch the day</h2>
+      {% include video.html src=page.video.src poster=page.video.poster label=page.video.label %}
+    </div>
+    {%- endif %}
   </div>
 </section>
 

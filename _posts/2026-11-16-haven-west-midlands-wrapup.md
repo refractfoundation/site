@@ -9,6 +9,8 @@ On Saturday 14 November, ten teenagers aged 13 to 18 spent the day at the Univer
 
 By the end of the 12 hours, the room had produced six finished, playable games, all of them published online for anyone to try.
 
+{% include video.html src="/assets/videos/haven-recap.mp4" poster="/assets/videos/haven-recap-poster.jpg" label="Haven West Midlands recap video" %}
+
 ![The full room at Haven West Midlands](/assets/images/events/haven-west-midlands-2026/haven-west-midlands-2026-012.jpg)
 
 ## How the day worked

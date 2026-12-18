@@ -16,6 +16,9 @@ hero:
 # The event's Hack Club logo, shown in the hero and on the event cards.
 logo: { src: /assets/images/events/haven-west-midlands-2026/haven-logo.png, w: 588, h: 379, alt: Hack Club Haven }
 
+# The recap video, shown under the story of the day.
+video: { src: /assets/videos/haven-recap.mp4, poster: /assets/videos/haven-recap-poster.jpg, label: Haven West Midlands recap video }
+
 facts:
   - { label: Attendees, value: 10 teenagers }
   - { label: Volunteers, value: "5" }

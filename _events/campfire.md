@@ -15,6 +15,9 @@ hero:
 # The event's Hack Club logo, shown in the hero and on the event cards.
 logo: { src: /assets/images/events/campfire-birmingham-2026/campfire-logo.svg, w: 912, h: 262, alt: Hack Club Campfire }
 
+# The recap video, shown under the story of the day.
+video: { src: /assets/videos/campfire-recap.mp4, poster: /assets/videos/campfire-recap-poster.jpg, label: Campfire Birmingham recap video }
+
 facts:
   - { label: Attendees, value: 14 teenagers }
   - { label: Volunteers, value: "6" }
