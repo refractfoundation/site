@@ -11,6 +11,8 @@ By the end, 6 games had been shipped, and for many of the attendees it was their
 
 ![The full room at Campfire Birmingham](/assets/images/events/campfire-birmingham-2026/campfire-birmingham-2026-065.jpg)
 
+{% include video.html src="/assets/videos/campfire-recap.mp4" poster="/assets/videos/campfire-recap-poster.jpg" label="Campfire Birmingham recap video" %}
+
 ## Getting there
 
 The event was the result of several months of preparation. I spent a significant amount of time securing the venue, coordinating with partners and sponsors, planning logistics and developing the structure of the day. Alongside this, there was marketing and outreach to schools and students to make sure the event reached the right audience.
