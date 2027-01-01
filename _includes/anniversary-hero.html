@@ -14,7 +14,7 @@
       <h1 id="anniv-title">One year of<br>real skills.</h1>
       <p>A year of game jams, research and young people building things. Here’s to year two.</p>
       <div class="button-row">
-        <a class="button button--primary" href="#first-year">See our first year</a>
+        <a class="button button--primary" href="/news/one-year-of-refract">Read our 2026 recap</a>
         <a class="button button--light" href="https://donate.refractfoundation.org">Support year two</a>
       </div>
     </div>
@@ -24,6 +24,15 @@
 <section class="section anniv-only" id="first-year" aria-labelledby="first-year-heading">
   <div class="wrap">
     <h2 id="first-year-heading" class="rule">Our first year</h2>
+    <a class="anniv-feature" href="/news/one-year-of-refract">
+      {% include picture.html photo="haven-west-midlands-2026-030" sizes="(max-width: 860px) 100vw, 650px" %}
+      <div class="anniv-feature__body">
+        <p class="anniv-feature__eyebrow">Our 2026 recap</p>
+        <h3>One year of Refract</h3>
+        <p>Two game jams, twelve games and our first Census pilot: how our first year went.</p>
+        <span class="anniv-feature__more">Read the recap {% include icon-arrow.html %}</span>
+      </div>
+    </a>
     <ul class="anniv-stats">
       {%- for stat in site.data.anniversary.stats %}
       <li class="anniv-stats__item anniv-stats__item--{{ stat.tone }}"><b>{{ stat.value }}</b><span>{{ stat.text }}</span></li>
