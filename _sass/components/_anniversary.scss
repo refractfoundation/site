@@ -145,7 +145,8 @@ html.anniversary {
 .anniv-thanks {
   text-align: center;
 
-  img { width: min(360px, 100%); height: auto; }
+  // The base styles make images block-level, so text-align alone does not centre this.
+  img { width: min(360px, 100%); height: auto; margin-inline: auto; }
   h2 { margin: 1rem 0; font-size: clamp(2.4rem, 5vw, 3.25rem); }
   p { max-width: 60ch; margin: 0 auto; font-size: 1.35rem; }
 }
