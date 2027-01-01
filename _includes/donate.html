@@ -1,7 +1,11 @@
 <section class="donate" aria-labelledby="donate-heading">
   <div class="wrap donate__inner">
     <div>
-      <h2 id="donate-heading">Refract is entirely youth-led.</h2>
+      <h2 id="donate-heading">
+        {%- include anniversary-flag.html -%}
+        <span class="anniv-off">Refract is entirely youth-led.</span>
+        {%- if anniversary %}<span class="anniv-only">Help us make year two count.</span>{% endif -%}
+      </h2>
       <p>Your donation helps us deliver programmes, events and resources that empower young people through technology and education.</p>
     </div>
     <a class="button button--dark" href="https://donate.refractfoundation.org">Donate today {% include icon-arrow.html %}</a>

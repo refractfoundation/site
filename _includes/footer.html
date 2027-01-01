@@ -2,7 +2,11 @@
   <div class="wrap">
     <div class="site-footer__grid">
       <div class="site-footer__brand">
-        <img src="/assets/images/brand/refract-full-colour.svg" alt="The Refract Foundation" width="122" height="44" />
+        {%- include anniversary-flag.html -%}
+        <img class="anniv-off" src="/assets/images/brand/refract-full-colour.svg" alt="The Refract Foundation" width="122" height="44" />
+        {%- if anniversary %}
+        <img class="anniv-only" src="/assets/images/brand/anniversary/refract-1yr-lockup.svg" alt="The Refract Foundation, one year" width="228" height="60" />
+        {%- endif %}
         <p class="site-footer__about">A youth-led initiative making digital skills accessible across the West Midlands.</p>
       </div>
       <div>

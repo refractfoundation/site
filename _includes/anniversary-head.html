@@ -1,0 +1,15 @@
+{%- comment -%}
+  Adds html.anniversary while the theme is running. Checked in the visitor's browser,
+  so the theme ends on time without a rebuild. Builds after the end date drop it.
+{%- endcomment -%}
+<script>
+  if (Date.now() < Date.parse("{{ site.data.anniversary.ends }}")) {
+    document.documentElement.classList.add("anniversary");
+    var icon = document.querySelector('link[rel="icon"]');
+    if (icon) {
+      icon.type = "image/svg+xml";
+      icon.removeAttribute("sizes");
+      icon.href = "/assets/images/brand/anniversary/refract-1yr-mark.svg";
+    }
+  }
+</script>

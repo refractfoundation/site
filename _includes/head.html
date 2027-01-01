@@ -11,6 +11,11 @@
   />
   <link rel="stylesheet" href="/assets/css/main.css?v={{ site.time | date: '%s' }}" />
 
+  {%- include anniversary-flag.html -%}
+  {%- if anniversary %}
+  {% include anniversary-head.html %}
+  {%- endif %}
+
   <!-- Tawk.to chat widget -->
   <script>
     var Tawk_API = Tawk_API || {},

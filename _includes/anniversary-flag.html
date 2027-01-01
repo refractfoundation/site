@@ -1,0 +1,6 @@
+{%- comment -%} Sets `anniversary` to true while a build should include the theme. {%- endcomment -%}
+{%- assign now_epoch = site.time | date: "%s" | plus: 0 -%}
+{%- assign anniversary = false -%}
+{%- if site.data.anniversary.enabled and now_epoch < site.data.anniversary.ends_epoch -%}
+  {%- assign anniversary = true -%}
+{%- endif -%}
