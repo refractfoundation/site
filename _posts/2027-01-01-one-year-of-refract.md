@@ -1,7 +1,7 @@
 ---
 title: "One Year of Refract: Our 2026 Recap"
 author: Oliver Potter
-cover: haven-west-midlands-2026-000
+cover: haven-west-midlands-2026-030
 permalink: /news/one-year-of-refract
 description: "Two teen game jams, twelve games and our first Digital Literacy Census: looking back at Refract Foundation's first year."
 ---
