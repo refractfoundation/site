@@ -85,6 +85,30 @@ html.anniversary {
   }
 }
 
+.anniv-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  margin-top: 2.4rem;
+  background: var(--forest);
+  color: var(--cream);
+  text-decoration: none;
+
+  picture, img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  img { min-height: 360px; }
+
+  &__body {
+    align-self: center;
+    padding: 2.4rem;
+
+    h3 { margin: 0.3rem 0 0.8rem; color: var(--cream); font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.1; }
+    p { margin: 0; font-size: 1.2rem; }
+  }
+
+  &__eyebrow { color: var(--oak); font-weight: 700; }
+  &__more { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1.4rem; color: var(--focus-on-dark); font-weight: 700; }
+  &__more svg { width: 1em; height: 1em; }
+}
+
 .anniv-stats,
 .anniv-cards {
   display: grid;
@@ -159,5 +183,8 @@ html.anniversary {
   }
 
   .anniv-stats,
-  .anniv-cards { grid-template-columns: 1fr; }
+  .anniv-cards,
+  .anniv-feature { grid-template-columns: 1fr; }
+
+  .anniv-feature img { min-height: 0; }
 }
