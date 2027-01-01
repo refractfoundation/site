@@ -1,0 +1,12 @@
+# Temporary first anniversary theme. Visitors see it until `ends`, then the site
+# returns to normal by itself (_includes/anniversary-head.html). To turn it off
+# early, set `enabled: false`.
+enabled: true
+# Midnight at the start of 1 February 2027, UK time. Keep both values in step.
+ends: "2027-02-01T00:00:00Z"
+ends_epoch: 1801440000
+
+stats:
+  - { value: "2", text: "teen game jams, Campfire and Haven", tone: forest }
+  - { value: "12", text: "games built by young people", tone: carrot }
+  - { value: "261", text: "students in our Census pilot", tone: census }

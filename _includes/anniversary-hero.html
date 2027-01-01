@@ -1,0 +1,59 @@
+<section class="anniv-hero anniv-only" aria-labelledby="anniv-title">
+  <div class="anniv-hero__photo">
+    {% include picture.html photo="haven-west-midlands-2026-009" sizes="(max-width: 860px) 100vw, 58vw" eager=true %}
+  </div>
+  <svg class="anniv-hero__bands" viewBox="0 0 1440 620" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 0H820L690 620H0Z" fill="#004225" />
+    <path d="M820 0H868L738 620H690Z" fill="#f94d00" />
+    <path d="M868 0H892L762 620H738Z" fill="#dac8ae" />
+    <path d="M892 0H904L774 620H762Z" fill="#00537c" />
+  </svg>
+  <div class="wrap">
+    <div class="anniv-hero__body on-dark">
+      <p class="anniv-hero__eyebrow">2026–2027 · Our first anniversary</p>
+      <h1 id="anniv-title">One year of<br>real skills.</h1>
+      <p>A year of game jams, research and young people building things. Here’s to year two.</p>
+      <div class="button-row">
+        <a class="button button--primary" href="#first-year">See our first year</a>
+        <a class="button button--light" href="https://donate.refractfoundation.org">Support year two</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section anniv-only" id="first-year" aria-labelledby="first-year-heading">
+  <div class="wrap">
+    <h2 id="first-year-heading" class="rule">Our first year</h2>
+    <ul class="anniv-stats">
+      {%- for stat in site.data.anniversary.stats %}
+      <li class="anniv-stats__item anniv-stats__item--{{ stat.tone }}"><b>{{ stat.value }}</b><span>{{ stat.text }}</span></li>
+      {%- endfor %}
+    </ul>
+    <div class="anniv-cards">
+      <a class="anniv-card" href="/our-work/campfire">
+        {% include picture.html photo="campfire-birmingham-2026-024" sizes="(max-width: 860px) 100vw, 400px" %}
+        <div class="anniv-card__body">
+          <p class="anniv-card__date">February 2026</p>
+          <h3>Campfire Birmingham</h3>
+          <p>Our first hackathon. Fourteen teenagers shipped six games in twelve hours.</p>
+        </div>
+      </a>
+      <a class="anniv-card anniv-card--census" href="/our-work/census">
+        <div class="anniv-card__body">
+          <p class="anniv-card__date">2025/26</p>
+          <h3>Census launched</h3>
+          <p>Our digital literacy research, piloted at Ormiston Sandwell Community Academy. 90% of students surveyed use AI tools, regularly or sometimes.</p>
+          <p class="anniv-card__source">Source: Refract Census pilot, 2025/26</p>
+        </div>
+      </a>
+      <a class="anniv-card" href="/our-work/haven">
+        {% include picture.html photo="haven-west-midlands-2026-014" sizes="(max-width: 860px) 100vw, 400px" %}
+        <div class="anniv-card__body">
+          <p class="anniv-card__date">14 November 2026</p>
+          <h3>Haven West Midlands</h3>
+          <p>Ten teenagers built six games around the theme “Bounce Back”.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

@@ -7,7 +7,12 @@ layout: default
 {%- assign upcoming = events | where_exp: "event", "event.date > site.time" -%}
 {%- assign past = events | where_exp: "event", "event.date <= site.time" -%}
 
+{%- include anniversary-flag.html -%}
+{% if anniversary %}{% include anniversary-hero.html %}{% endif %}
+
+<div class="anniv-off">
 {% include carousel.html slides=home.slides %}
+</div>
 
 <section class="section" aria-labelledby="gap-heading">
   <div class="wrap split">
@@ -121,5 +126,7 @@ layout: default
     </div>
   </div>
 </section>
+
+{% if anniversary %}{% include anniversary-thanks.html %}{% endif %}
 
 {% include donate.html %}
